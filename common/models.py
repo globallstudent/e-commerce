@@ -8,5 +8,10 @@ class BaseModel(models.Model):
     class Meta:
         abstract = True
         ordering = ['-created_at']
-        verbose_name = "Base Model"
-        verbose_name_plural = "Base Models"
+
+
+class MediaFile(BaseModel):
+    file = models.FileField(upload_to="files")
+
+    def __str__(self):
+        return self.file.name
