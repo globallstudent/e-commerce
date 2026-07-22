@@ -49,6 +49,10 @@ DJANGO_APPS = [
 LOCAL_APPS = [
     'accounts',
     'common',
+    'products',
+    'carts',
+    'orders',
+    'payments',
 ]
 
 EXTERNAL_APPS = [
