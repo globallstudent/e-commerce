@@ -8,9 +8,14 @@ class ProductListAPIView(ListAPIView):
     queryset = Product.objects.filter(is_active=True).select_related("brand", "category")
     serializer_class = ProductListSerializer
     permission_classes = []
+    filterset_fields = ["brand", "category", "brand__slug", "category__slug"]
+    search_fields = ["name", "description"]
+    ordering_fields = ["name", "created_at"]
+    ordering = ["-created_at"]
 
 
 class ProductRetrieveAPIView(RetrieveAPIView):
     queryset = Product.objects.filter(is_active=True).select_related("brand", "category")
     serializer_class = ProductListSerializer
     permission_classes = []
+    lookup_field = "slug"

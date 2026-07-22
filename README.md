@@ -35,6 +35,7 @@ uv run python manage.py runserver
 |---|---|
 | `/api/accounts/` | `register/`, `token/`, `token/refresh/`, `me/`, `login/`, `logout/` |
 | `/api/products/` | product CRUD, `brands/`, `categories/`, `colors/`, `sizes/`, `variants/` |
+| `/api/common/` | `media/upload/` |
 | `/api/orders/` | (in progress) |
 
 Interactive docs: `/api/docs/` (OpenAPI schema at `/api/schema/`).

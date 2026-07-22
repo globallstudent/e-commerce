@@ -6,21 +6,14 @@ from products.api_endpoints.Product.ProductVariantList.serializers import Produc
 
 
 class ProductVariantListAPIView(ListAPIView):
-    queryset = ProductVariant.objects.all()
+    queryset = ProductVariant.objects.select_related("product", "color", "size")
     serializer_class = ProductVariantListSerializer
     permission_classes = []
-
-    def get(self, request, *args, **kwargs):
-        serializer = self.serializer_class(self.get_queryset(), many=True)
-        return Response(serializer.data)
+    filterset_fields = ["product", "color", "size", "is_active"]
+    ordering_fields = ["price", "created_at"]
 
 
 class ProductVariantRetrieveAPIView(RetrieveAPIView):
-    queryset = ProductVariant.objects.all()
+    queryset = ProductVariant.objects.select_related("product", "color", "size")
     serializer_class = ProductVariantListSerializer
     permission_classes = []
-    lookup_field = 'pk'
-
-    def get(self, request, *args, **kwargs):
-        serializer = self.serializer_class(self.get_object())
-        return Response(serializer.data)
