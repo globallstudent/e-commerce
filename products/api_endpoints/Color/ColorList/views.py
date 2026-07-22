@@ -1,5 +1,4 @@
 from rest_framework.generics import ListAPIView, RetrieveAPIView
-from rest_framework import permissions
 
 from products.models import Color
 from products.api_endpoints.Color.ColorList.serializers import ColorListSerializer
