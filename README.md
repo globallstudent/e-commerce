@@ -10,7 +10,7 @@ REST API for an e-commerce platform built with Django and Django REST Framework.
 
 ## Apps
 
-- `accounts` — custom email-based user model, session auth
+- `accounts` — custom email-based user model, JWT + session auth
 - `common` — shared base model, media files, choices
 - `products` — products, variants (price/stock/color/size), brands, categories
 - `carts` — user cart and cart items
@@ -33,8 +33,10 @@ uv run python manage.py runserver
 
 | Prefix | Description |
 |---|---|
-| `/api/accounts/` | login, logout |
+| `/api/accounts/` | `register/`, `token/`, `token/refresh/`, `me/`, `login/`, `logout/` |
 | `/api/products/` | product CRUD, `brands/`, `categories/`, `colors/`, `sizes/`, `variants/` |
 | `/api/orders/` | (in progress) |
+
+Interactive docs: `/api/docs/` (OpenAPI schema at `/api/schema/`).
 
 Catalog reads are public; writes require an admin user.
