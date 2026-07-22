@@ -1,13 +1,38 @@
 [project]
 name = "e-commerce"
 version = "0.1.0"
-description = "Add your description here"
+description = "E-commerce REST API (Django + DRF)"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "django>=5.2.3",
+    "django-cors-headers>=4.9.0",
+    "django-filter>=26.1",
     "djangorestframework>=3.16.0",
+    "djangorestframework-simplejwt>=5.5.1",
+    "drf-spectacular>=0.30.0",
     "pillow>=11.2.1",
     "psycopg2-binary>=2.9.10",
     "python-dotenv>=1.1.0",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-django>=4.12.0",
+    "ruff>=0.15.22",
+]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "core.settings"
+python_files = ["tests.py", "test_*.py"]
+
+[tool.ruff]
+line-length = 100
+exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+ignore = ["F403", "F405"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]

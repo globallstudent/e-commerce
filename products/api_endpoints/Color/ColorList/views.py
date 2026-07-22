@@ -1,5 +1,4 @@
-from rest_framework.generics import ListAPIView
-from rest_framework import permissions
+from rest_framework.generics import ListAPIView, RetrieveAPIView
 
 from products.models import Color
 from products.api_endpoints.Color.ColorList.serializers import ColorListSerializer
@@ -8,4 +7,10 @@ from products.api_endpoints.Color.ColorList.serializers import ColorListSerializ
 class ColorListAPIView(ListAPIView):
     queryset = Color.objects.all()
     serializer_class = ColorListSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = []
+
+
+class ColorRetrieveAPIView(RetrieveAPIView):
+    queryset = Color.objects.all()
+    serializer_class = ColorListSerializer
+    permission_classes = []

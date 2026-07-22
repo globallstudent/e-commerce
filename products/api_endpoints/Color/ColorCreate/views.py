@@ -8,4 +8,4 @@ from products.api_endpoints.Color.ColorCreate.serializers import ColorCreateSeri
 class ColorCreateAPIView(CreateAPIView):
     queryset = Color.objects.all()
     serializer_class = ColorCreateSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]

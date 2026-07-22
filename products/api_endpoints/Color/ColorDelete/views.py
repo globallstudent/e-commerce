@@ -6,4 +6,4 @@ from products.models import Color
 
 class ColorDeleteAPIView(DestroyAPIView):
     queryset = Color.objects.all()
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]
