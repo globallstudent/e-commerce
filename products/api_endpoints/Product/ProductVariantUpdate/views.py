@@ -1,7 +1,7 @@
 from rest_framework.generics import UpdateAPIView
 
 from products.models import ProductVariant
-from products.api_endpoints.ProductVariantUpdate.serializers import ProductVariantUpdateSerializer
+from products.api_endpoints.Product.ProductVariantUpdate.serializers import ProductVariantUpdateSerializer
 
 
 class ProductVariantUpdateAPIView(UpdateAPIView):

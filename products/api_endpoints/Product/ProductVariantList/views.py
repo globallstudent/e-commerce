@@ -2,7 +2,7 @@ from rest_framework.generics import ListAPIView, RetrieveAPIView
 from rest_framework.response import Response
 
 from products.models import ProductVariant
-from products.api_endpoints.ProductVariantList.serializers import ProductVariantListSerializer
+from products.api_endpoints.Product.ProductVariantList.serializers import ProductVariantListSerializer
 
 
 class ProductVariantListAPIView(ListAPIView):
