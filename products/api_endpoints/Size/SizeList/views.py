@@ -9,7 +9,7 @@ from products.api_endpoints.Size.SizeList.serializers import SizeListSerializer
 class SizeListAPIView(ListAPIView):
     queryset = Size.objects.all()
     serializer_class = SizeListSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = []
 
     def get(self, request, *args, **kwargs):
         serializer = self.serializer_class(self.get_queryset(), many=True)

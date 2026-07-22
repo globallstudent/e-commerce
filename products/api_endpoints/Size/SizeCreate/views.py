@@ -8,4 +8,4 @@ from products.api_endpoints.Size.SizeCreate.serializers import SizeCreateSeriali
 class SizeCreateAPIView(CreateAPIView):
     queryset = Size.objects.all()
     serializer_class = SizeCreateSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]

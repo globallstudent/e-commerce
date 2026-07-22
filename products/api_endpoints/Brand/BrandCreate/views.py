@@ -8,4 +8,4 @@ from products.api_endpoints.Brand.BrandCreate.serializers import BrandCreateSeri
 class BrandCreateAPIView(CreateAPIView):
     queryset = Brand.objects.all()
     serializer_class = BrandCreateSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]

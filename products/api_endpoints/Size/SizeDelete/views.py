@@ -6,5 +6,5 @@ from products.models import Size
 
 class SizeDeleteAPIView(DestroyAPIView):
     queryset = Size.objects.all()
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]
     lookup_field = 'pk'

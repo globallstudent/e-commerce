@@ -8,4 +8,4 @@ from products.api_endpoints.Brand.BrandUpdate.serializers import BrandUpdateSeri
 class BrandUpdateAPIView(UpdateAPIView):
     queryset = Brand.objects.all()
     serializer_class = BrandUpdateSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]

@@ -6,4 +6,4 @@ from products.models import Brand
 
 class BrandDeleteAPIView(DestroyAPIView):
     queryset = Brand.objects.all()
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]

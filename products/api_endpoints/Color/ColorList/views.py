@@ -8,10 +8,10 @@ from products.api_endpoints.Color.ColorList.serializers import ColorListSerializ
 class ColorListAPIView(ListAPIView):
     queryset = Color.objects.all()
     serializer_class = ColorListSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = []
 
 
 class ColorRetrieveAPIView(RetrieveAPIView):
     queryset = Color.objects.all()
     serializer_class = ColorListSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = []

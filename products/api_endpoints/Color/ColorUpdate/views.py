@@ -8,4 +8,4 @@ from products.api_endpoints.Color.ColorUpdate.serializers import ColorUpdateSeri
 class ColorUpdateAPIView(UpdateAPIView):
     queryset = Color.objects.all()
     serializer_class = ColorUpdateSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]

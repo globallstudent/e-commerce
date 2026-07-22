@@ -8,4 +8,4 @@ from products.api_endpoints.Size.SizeUpdate.serializers import SizeUpdateSeriali
 class SizeUpdateAPIView(UpdateAPIView):
     queryset = Size.objects.all()
     serializer_class = SizeUpdateSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [permissions.IsAdminUser]

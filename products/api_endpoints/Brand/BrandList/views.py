@@ -8,10 +8,10 @@ from products.api_endpoints.Brand.BrandList.serializers import BrandListSerializ
 class BrandListAPIView(ListAPIView):
     queryset = Brand.objects.all()
     serializer_class = BrandListSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = []
 
 
 class BrandRetrieveAPIView(RetrieveAPIView):
     queryset = Brand.objects.all()
     serializer_class = BrandListSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = []
