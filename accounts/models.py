@@ -6,7 +6,6 @@ from accounts.manager import UserManager
 
 class User(AbstractBaseUser, PermissionsMixin, BaseModel):
     email = models.EmailField(unique=True, verbose_name="Email Address")
-    password = models.CharField(max_length=128, verbose_name="Password")
     phone_number = models.CharField(max_length=20, blank=True, null=True, verbose_name="Phone Number")
     first_name = models.CharField(max_length=30, blank=True, null=True, verbose_name="First Name")
     last_name = models.CharField(max_length=30, blank=True, null=True, verbose_name="Last Name")
